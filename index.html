@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paasword Generator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Generate a <span>Random Paasword</span></h2>
+        <div class="password_box">
+            <input type="text" name="" id="password" placeholder="password" readonly>
+            <div class="copy_icon icon_img"><i class="fa-regular fa-copy"></i></div>
+
+        </div>
+        <div class="length_row">
+            <div class="pas-val">
+                <p>Paasword Length</p>
+                <span id="password_value">0</span>
+            </div>
+            <input type="range" name="" id="password_length" min="4" max="20" value="12">
+        </div>
+        <div class="lable_row">
+            <div class="lab_rw">
+                <div class="radio_icon icon_img"></div>
+                <i class="fa-regular fa-circle"></i>
+                <label for="uppercase">Include Uppercase Letters(A-Z)</label>
+                <input type="checkbox" id="uppercase" hidden>
+            </div>
+            <div class="lab_rw">
+               <i class="fa-regular fa-circle"></i>
+                <label for="lowercase">Include Lowercase Letters(a-z)</label>
+                <input type="checkbox" id="lowercase" hidden>
+            </div>
+            <div class="lab_rw">
+                <i class="fa-regular fa-circle"></i>
+                <label for="symbol">Include Special Symbol(@$-&)</label>
+                <input type="checkbox" id="symbol" hidden>
+            </div>
+            <div class="lab_rw">
+                <i class="fa-regular fa-circle"></i>
+                <label for="number">Include Numbers(0-9)</label>
+                <input type="checkbox" id="number" hidden>
+            </div>
+            <button id="gen_btn"><i class="fa-solid fa-bolt"></i> Generate Paasword</button>
+
+        </div>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

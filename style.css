@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    background: #f0f0f0;
+}
+
+.container {
+    background: #fff;
+    width: 30%;
+    padding: 10px 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+h2 {
+    margin: 15px 0 20px 0;
+    color: #1a237e;
+    font-size: 24px;
+}
+
+h2 span {
+    display: block;
+    text-decoration: 3px underline #1a237e;
+    text-underline-offset: 10px;
+}
+
+.icon_img img {
+    max-width: 100%;
+    width: 20px;
+}
+
+.lab_rw {
+    display: flex;
+    align-items: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 10px 0;
+    padding: 15px;
+    font-size: 14px;
+}
+
+.password_box {
+    position: relative;
+    margin: 15px 0;
+}
+
+#password {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 1px solid #1a237e;
+    border-radius: 2px;
+    color: #1a237e;
+    font-weight: 600;
+}
+
+.copy_icon {
+    position: absolute;
+    right: 15px;
+    top: 12px;
+}
+
+.copy_icon i {
+    font-size: 20px;
+    color: #1a237e;
+}
+
+.pas-val {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pas-val p {
+    font-size: 15px;
+    color: #1a237e;
+    font-weight: 600;
+}
+#password_length{
+    appearance: none;
+    width: 100%;
+    background: #2600ff;
+    height: 5px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+#password_length::-webkit-slider-thumb{
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    background: #2600ff;
+    border: 2px solid #fff;
+    outline: 2px solid #2600ff;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.lab_rw i{
+    font-size: 16px;
+    color: #1a237e;
+    margin-right: 10px;
+}
+#gen_btn{
+    padding: 10px;
+    background: #1a237e;
+    width: 100%;
+    color: #fff;
+    border: none;
+    display: table;
+    margin: 20px auto 0;
+    border-radius: 2px;
+}
+
+
